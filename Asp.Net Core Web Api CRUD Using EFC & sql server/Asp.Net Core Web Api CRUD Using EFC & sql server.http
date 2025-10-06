@@ -1,0 +1,6 @@
+@Asp.Net_Core_Web_Api_CRUD_Using_EFC___sql_server_HostAddress = http://localhost:5001
+
+GET {{Asp.Net_Core_Web_Api_CRUD_Using_EFC___sql_server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
